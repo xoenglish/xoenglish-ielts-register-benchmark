@@ -1,0 +1,425 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="robots" content="index, follow" />
+  <title>IELTS &amp; Academic English Register Benchmark — 4.84M-Sentence Empirical Guide | XO English</title>
+  <meta name="description" content="Avoid unnatural textbook idioms in IELTS Speaking and informal slang in IELTS Writing. Interactive 28-pair empirical register benchmark across 4,842,274 TV, film, TED talk, and classic book sentences." />
+  <link rel="canonical" href="https://xoenglish-ielts-lab.web.app/" />
+  <meta property="og:title" content="IELTS &amp; Academic English Register Benchmark — XO English" />
+  <meta property="og:description" content="28 audited spoken-vs-written IELTS Band 7–9 word pairs verified across 4.84M TV, Movie, TED &amp; Book sentences." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://xoenglish-ielts-lab.web.app/" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "LearningResource",
+    "name": "IELTS & Academic English Register Benchmark (4.84M-Sentence Corpus)",
+    "url": "https://xoenglish-ielts-lab.web.app/",
+    "educationalLevel": "CEFR B2-C2 / IELTS Band 7-9",
+    "learningResourceType": "Interactive Reference",
+    "isAccessibleForFree": true,
+    "license": "https://creativecommons.org/licenses/by/4.0/",
+    "author": {
+      "@type": "Person",
+      "name": "Owen Lee",
+      "identifier": "https://orcid.org/0009-0003-8638-2870"
+    },
+    "publisher": {
+      "@type": "Organization",
+      "name": "XO English",
+      "url": "https://www.xoenglish.com/"
+    },
+    "isBasedOn": "https://www.xoenglish.com/research/exam-lexicon-register-and-pronoun-slot-study/"
+  }
+  </script>
+  <style>
+    :root {
+      --bg: #f8fafc;
+      --surface: #ffffff;
+      --ink: #0f172a;
+      --muted: #475569;
+      --border: #e2e8f0;
+      --brand: #1d4ed8;
+      --brand-soft: #eff6ff;
+      --speaking: #d97706;
+      --ted: #0284c7;
+      --writing: #7c3aed;
+      --ok: #059669;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, Helvetica, Arial, sans-serif;
+      background: var(--bg);
+      color: var(--ink);
+      line-height: 1.65;
+    }
+    a { color: var(--brand); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    .container { max-width: 1060px; margin: 0 auto; padding: 32px 20px 64px; }
+    .hero {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-top: 4px solid var(--brand);
+      border-radius: 14px;
+      padding: 28px 28px 24px;
+      margin-bottom: 24px;
+      box-shadow: 0 2px 10px rgba(15,23,42,0.04);
+    }
+    .kicker { font-size: 12px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.08em; color: var(--brand); margin-bottom: 6px; }
+    h1 { margin: 0 0 10px; font-size: 28px; line-height: 1.25; }
+    .lead { margin: 0 0 18px; color: var(--muted); font-size: 15.5px; max-width: 820px; }
+    .actions { display: flex; flex-wrap: wrap; gap: 10px; }
+    .btn {
+      display: inline-block; padding: 9px 16px; border-radius: 9px; font-size: 14px; font-weight: 600;
+      background: var(--brand); color: #fff;
+    }
+    .btn:hover { background: #1e40af; text-decoration: none; }
+    .btn-outline { background: var(--surface); color: var(--ink); border: 1px solid var(--border); }
+    .btn-outline:hover { background: #f1f5f9; text-decoration: none; }
+    .metrics {
+      display: grid; grid-template-columns: repeat(auto-fit, minmax(215px, 1fr)); gap: 12px; margin-bottom: 24px;
+    }
+    .metric {
+      background: var(--surface); border: 1px solid var(--border); border-radius: 12px; padding: 14px 16px;
+    }
+    .metric b { display: block; font-size: 22px; color: var(--ink); }
+    .metric span { font-size: 13px; color: var(--muted); }
+    .panel {
+      background: var(--surface); border: 1px solid var(--border); border-radius: 14px; padding: 22px 24px; margin-bottom: 24px;
+    }
+    .panel h2 { margin: 0 0 8px; font-size: 20px; }
+    .toolbar { display: flex; flex-wrap: wrap; gap: 8px; margin: 14px 0 16px; }
+    .search {
+      flex: 1 1 260px; padding: 9px 13px; border: 1px solid var(--border); border-radius: 9px; font-size: 14px;
+    }
+    .tab {
+      padding: 7px 12px; border-radius: 999px; border: 1px solid var(--border); background: #f8fafc;
+      color: var(--muted); font-size: 13px; font-weight: 600; cursor: pointer;
+    }
+    .tab.active, .tab:hover { background: var(--brand); color: #fff; border-color: var(--brand); }
+    table { width: 100%; border-collapse: collapse; font-size: 14px; }
+    th, td { text-align: left; padding: 11px 10px; border-bottom: 1px solid var(--border); vertical-align: top; }
+    th { font-size: 12px; text-transform: uppercase; letter-spacing: 0.04em; color: var(--muted); background: #f8fafc; }
+    .chip { display: inline-block; padding: 2px 8px; border-radius: 6px; font-size: 12px; font-weight: 600; }
+    .c-speak { background: #fef3c7; color: #92400e; }
+    .c-ted { background: #e0f2fe; color: #075985; }
+    .c-write { background: #ede9fe; color: #5b21b6; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(290px, 1fr)); gap: 16px; }
+    .box { background: #f8fafc; border: 1px solid var(--border); border-radius: 11px; padding: 16px; }
+    .box h3 { margin: 0 0 6px; font-size: 16px; }
+    .box p { margin: 0 0 10px; font-size: 14px; color: var(--muted); }
+    .quiz-q { background: #f8fafc; border: 1px solid var(--border); border-radius: 10px; padding: 14px 16px; margin-bottom: 12px; }
+    .quiz-opts { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 8px; }
+    .quiz-btn { padding: 7px 12px; border-radius: 8px; border: 1px solid var(--border); background: #fff; cursor: pointer; font-size: 13.5px; }
+    .quiz-btn:hover { border-color: var(--brand); }
+    .quiz-fb { margin-top: 8px; font-size: 13.5px; font-weight: 600; }
+    footer { text-align: center; font-size: 13px; color: var(--muted); border-top: 1px solid var(--border); padding-top: 18px; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header class="hero">
+      <div class="kicker">Open-Access Corpus Linguistics · IELTS &amp; TOEFL Register Guide</div>
+      <h1>IELTS &amp; Academic English Register Benchmark</h1>
+      <p class="lead">
+        Most Band 6.5 candidates lose Lexical Resource marks not because of small vocabulary, but because of
+        <strong>register mismatch</strong>—dropping 19th-century literary connectors into IELTS Speaking Part 1 or using TV slang in Academic Task 2.
+        This free reference compares <strong>24 high-stakes spoken vs. written expression pairs</strong> empirically audited across
+        <a href="https://www.xoenglish.com/"><strong>XO English's 4,842,274-sentence corpus</strong></a>
+        (25 TV series, 518 movies, 6,520 TED talks, and 1,178 classic books).
+      </p>
+      <div class="actions">
+        <a class="btn" href="https://www.xoenglish.com/tools/ielts-speaking-clips/">Practice IELTS Speaking Video Clips &rarr;</a>
+        <a class="btn btn-outline" href="https://www.xoenglish.com/tools/business-vs-casual-english/">Side-by-Side Formal vs. Casual Diff</a>
+        <a class="btn btn-outline" href="https://www.xoenglish.com/tools/register-checker/">Check Any Phrase Across 4 Registers</a>
+        <a class="btn btn-outline" href="https://www.xoenglish.com/tools/register-quiz/">30-Second Daily Register Quiz</a>
+      </div>
+    </header>
+
+    <div class="metrics">
+      <div class="metric"><b>4,842,274</b><span>Time-aligned sentences across 4 balanced registers</span></div>
+      <div class="metric"><b>Cramér's V = 0.60</b><span>Measured statistical split between screen &amp; written norms</span></div>
+      <div class="metric"><b>0.15% Recall</b><span>Literal string search recall on pronoun-slot idioms vs. smart search</span></div>
+      <div class="metric"><b>7 Papers · 12 DOIs</b><span>CC BY 4.0 datasets on Zenodo, KCWorks &amp; Figshare</span></div>
+    </div>
+
+    <section class="panel">
+      <h2>24 High-Stakes Spoken vs. Written Pairs (IELTS Speaking vs. Academic Writing)</h2>
+      <p style="margin:0 0 10px;color:var(--muted);font-size:14px;">
+        Search or filter by exam skill. Click any live expression to hear real video/audio clips with 0.75x shadowing directly on
+        <a href="https://www.xoenglish.com/">www.xoenglish.com</a>.
+      </p>
+      <div class="toolbar">
+        <input id="q" class="search" type="search" placeholder="Filter pairs, e.g. contrast, figure out, speaking, essay, metaphor..." />
+        <button class="tab active" data-f="all">All Pairs (24)</button>
+        <button class="tab" data-f="speaking">Speaking Part 1–2</button>
+        <button class="tab" data-f="part3">Speaking Part 3 / TED</button>
+        <button class="tab" data-f="writing">Academic Writing Task 2</button>
+      </div>
+      <div style="overflow-x:auto;">
+        <table>
+          <thead>
+            <tr>
+              <th>Natural Spoken (TV / Film)</th>
+              <th>Academic / Essay Counterpart</th>
+              <th>Best Exam Use</th>
+              <th>4.84M-Sentence Corpus Evidence</th>
+            </tr>
+          </thead>
+          <tbody id="tbody">
+            <tr data-f="speaking writing">
+              <td><a href="https://www.xoenglish.com/phrase/figure-out/"><strong>figure out</strong></a></td>
+              <td><a href="https://www.xoenglish.com/word/ascertain/"><strong>ascertain</strong></a></td>
+              <td><span class="chip c-speak">Speaking &amp; TED</span></td>
+              <td><code>figure out</code> is 54.5% screen + 41.8% TED; <code>ascertain</code> is 97.0% classic books (sounds overly legal in speech).</td>
+            </tr>
+            <tr data-f="speaking writing">
+              <td><a href="https://www.xoenglish.com/tools/antithesis-contrast-rhetoric-explorer/"><strong>actually / then again</strong></a></td>
+              <td><a href="https://www.xoenglish.com/tools/antithesis-contrast-rhetoric-explorer/"><strong>on the contrary</strong></a></td>
+              <td><span class="chip c-write">Writing Only</span></td>
+              <td><code>on the contrary</code> is 97.3% classic books (1,450/1,490 hits; WP-06); overuse makes Speaking Part 1 sound rehearsed.</td>
+            </tr>
+            <tr data-f="part3 writing">
+              <td><a href="https://www.xoenglish.com/tools/antithesis-contrast-rhetoric-explorer/"><strong>whereas / while</strong></a></td>
+              <td><a href="https://www.xoenglish.com/tools/antithesis-contrast-rhetoric-explorer/"><strong>by contrast</strong></a></td>
+              <td><span class="chip c-write">Task 2 &amp; Lectures</span></td>
+              <td><code>by contrast</code> appears only 1 time in 2.09M TV/film lines (0.9%), but thrives in essays &amp; TED talks (99.1%).</td>
+            </tr>
+            <tr data-f="speaking">
+              <td><a href="https://www.xoenglish.com/tools/screenwriting-metaphor-subtext-explorer/"><strong>kidding yourself</strong></a></td>
+              <td><a href="https://www.xoenglish.com/tools/screenwriting-metaphor-subtext-explorer/"><strong>self-deception</strong></a></td>
+              <td><span class="chip c-speak">Speaking Idiomatic</span></td>
+              <td><code>self-deception</code> has 0 TV/movie hits (WP-05); native speakers use <code>Who are you kidding?</code> (97.2% screen).</td>
+            </tr>
+            <tr data-f="speaking writing">
+              <td><a href="https://www.xoenglish.com/word/still/"><strong>still / even so</strong></a></td>
+              <td><a href="https://www.xoenglish.com/word/nevertheless/"><strong>nevertheless</strong></a></td>
+              <td><span class="chip c-write">Essay Cohesion</span></td>
+              <td><code>nevertheless</code> clusters 76.0% in books and 19.2% in prepared talks, vs. 4.8% in spontaneous dialogue.</td>
+            </tr>
+            <tr data-f="speaking">
+              <td><a href="https://www.xoenglish.com/phrase/hang-in-there/"><strong>hang in there</strong></a></td>
+              <td><a href="https://www.xoenglish.com/tools/ielts-speaking-clips/"><strong>persevere</strong></a></td>
+              <td><span class="chip c-speak">Spoken Warmth</span></td>
+              <td><code>hang in there</code> is 95.4% TV/film &amp; 0.0% classic books—ideal for anecdotes in Speaking Part 2.</td>
+            </tr>
+            <tr data-f="part3">
+              <td><a href="https://www.xoenglish.com/tools/ielts-speaking-clips/"><strong>bounce back</strong></a></td>
+              <td><a href="https://www.xoenglish.com/word/resilience/"><strong>resilience</strong></a></td>
+              <td><span class="chip c-ted">Part 3 &amp; TED</span></td>
+              <td><code>resilience</code> is 81.2% TED &amp; public speeches—high-scoring lexical choice for abstract Part 3 answers.</td>
+            </tr>
+            <tr data-f="part3 writing">
+              <td><a href="https://www.xoenglish.com/word/everywhere/"><strong>everywhere</strong></a></td>
+              <td><a href="https://www.xoenglish.com/word/ubiquitous/"><strong>ubiquitous</strong></a></td>
+              <td><span class="chip c-ted">Part 3 &amp; Task 2</span></td>
+              <td><code>ubiquitous</code> is 78.5% TED talks and 13.3% books—strong Band 8 precision for technology topics.</td>
+            </tr>
+            <tr data-f="part3 writing">
+              <td><a href="https://www.xoenglish.com/word/kindness/"><strong>kindness / helping others</strong></a></td>
+              <td><a href="https://www.xoenglish.com/word/altruism/"><strong>altruism</strong></a></td>
+              <td><span class="chip c-ted">Part 3 &amp; Essays</span></td>
+              <td><code>altruism</code> appears 61.6% in TED talks and 31.5% in books (only 6.9% in TV dialogue).</td>
+            </tr>
+            <tr data-f="part3">
+              <td><a href="https://www.xoenglish.com/word/understand/"><strong>put yourself in their shoes</strong></a></td>
+              <td><a href="https://www.xoenglish.com/word/empathy/"><strong>empathy</strong></a></td>
+              <td><span class="chip c-ted">Modern Public Speech</span></td>
+              <td><code>empathy</code> is 82.6% contemporary TED talks vs. only 2.1% 19th-century books.</td>
+            </tr>
+            <tr data-f="speaking">
+              <td><a href="https://www.xoenglish.com/tools/hyperbole-pragmatics-explorer/"><strong>worried sick</strong></a></td>
+              <td><a href="https://www.xoenglish.com/word/anxious/"><strong>deeply anxious</strong></a></td>
+              <td><span class="chip c-speak">Part 2 Storytelling</span></td>
+              <td><code>worried sick</code> is 100.0% TV/film dialogue (WP-04)—natural Band 8 idiomatic hyperbole for personal stories.</td>
+            </tr>
+            <tr data-f="speaking">
+              <td><a href="https://www.xoenglish.com/tools/hyperbole-pragmatics-explorer/"><strong>driving me crazy</strong></a></td>
+              <td><a href="https://www.xoenglish.com/tools/hyperbole-pragmatics-explorer/"><strong>exasperating</strong></a></td>
+              <td><span class="chip c-speak">Spoken Affect</span></td>
+              <td><code>driving me crazy</code> is 96.0% screen speech; pair with concrete examples in Speaking Part 1–2.</td>
+            </tr>
+            <tr data-f="speaking writing">
+              <td><a href="https://www.xoenglish.com/tools/family-authority-boundary-explorer/"><strong>ground a teenager</strong></a></td>
+              <td><a href="https://www.xoenglish.com/tools/family-authority-boundary-explorer/"><strong>parental authority</strong></a></td>
+              <td><span class="chip c-write">Sociology Essay</span></td>
+              <td><code>you're grounded</code> is 100% screen dialogue while <code>parental authority</code> is 96.6% books / 0% screen (WP-07).</td>
+            </tr>
+            <tr data-f="speaking">
+              <td><a href="https://www.xoenglish.com/phrase/cut-to-the-chase/"><strong>cut to the chase</strong></a></td>
+              <td><a href="https://www.xoenglish.com/word/concise/"><strong>be concise</strong></a></td>
+              <td><span class="chip c-speak">Spoken / Business</span></td>
+              <td>88.9% screen dialogue + 11.1% TED talks; brisk modern workplace &amp; speaking idiom.</td>
+            </tr>
+            <tr data-f="speaking">
+              <td><a href="https://www.xoenglish.com/phrase/call-it-a-day/"><strong>call it a day</strong></a></td>
+              <td><a href="https://www.xoenglish.com/word/conclude/"><strong>conclude work</strong></a></td>
+              <td><span class="chip c-speak">Everyday Spoken</span></td>
+              <td>91.2% screen dialogue—effortless natural closer when recounting daily routines.</td>
+            </tr>
+            <tr data-f="speaking">
+              <td><a href="https://www.xoenglish.com/phrase/get-over-it/"><strong>get over it</strong></a></td>
+              <td><a href="https://www.xoenglish.com/word/recover/"><strong>recover emotionally</strong></a></td>
+              <td><span class="chip c-speak">Direct Spoken</span></td>
+              <td>93.5% screen dialogue; note blunt pragmatic tone—use in quoted speech or close-friend narratives.</td>
+            </tr>
+            <tr data-f="speaking writing">
+              <td><a href="https://www.xoenglish.com/pack/s01e01/a-little-vs-little/"><strong>a little</strong></a></td>
+              <td><a href="https://www.xoenglish.com/pack/s01e01/a-little-vs-little/"><strong>little (negative polarity)</strong></a></td>
+              <td><span class="chip c-ted">Polarity Precision</span></td>
+              <td>Minimal-pair quantifier trap: <code>a little hope</code> (positive) vs. <code>little hope</code> (near-zero); high-frequency exam pitfall.</td>
+            </tr>
+            <tr data-f="speaking writing">
+              <td><a href="https://www.xoenglish.com/pack/s01e01/a-few-vs-few/"><strong>a few</strong></a></td>
+              <td><a href="https://www.xoenglish.com/pack/s01e01/a-few-vs-few/"><strong>few (scarcity framing)</strong></a></td>
+              <td><span class="chip c-ted">Task 1 &amp; Speaking</span></td>
+              <td>Essential distinction in Academic Task 1 data descriptions and balanced Part 3 arguments.</td>
+            </tr>
+            <tr data-f="writing">
+              <td><a href="https://www.xoenglish.com/word/immediately/"><strong>right away</strong></a></td>
+              <td><a href="https://www.xoenglish.com/word/forthwith/"><strong>forthwith</strong></a></td>
+              <td><span class="chip c-write">Archaic Trap</span></td>
+              <td><code>forthwith</code> is 97.1% classic books/legal prose—avoid in IELTS Speaking &amp; modern essays alike.</td>
+            </tr>
+            <tr data-f="writing">
+              <td><a href="https://www.xoenglish.com/word/moderate/"><strong>moderate / restrained</strong></a></td>
+              <td><a href="https://www.xoenglish.com/word/abstemious/"><strong>abstemious</strong></a></td>
+              <td><span class="chip c-write">GRE / Literary</span></td>
+              <td><code>abstemious</code> is 100.0% classic books (0% TV, 0% TED)—classic "over-memorized GRE list" trap.</td>
+            </tr>
+            <tr data-f="speaking">
+              <td><a href="https://www.xoenglish.com/tools/rhetorical-questions-explorer/"><strong>Since when do you...?</strong></a></td>
+              <td><a href="https://www.xoenglish.com/tools/rhetorical-questions-explorer/"><strong>challenge consistency</strong></a></td>
+              <td><span class="chip c-speak">Pragmatic Fluency</span></td>
+              <td>100.0% TV/film dialogue (97 hits, WP-03)—signals pragmatic mastery in listening comprehension.</td>
+            </tr>
+            <tr data-f="speaking">
+              <td><a href="https://www.xoenglish.com/tools/phrasal-verb-finder/"><strong>worth one's while</strong></a></td>
+              <td><a href="https://www.xoenglish.com/tools/phrasal-verb-finder/"><strong>worthwhile / rewarding</strong></a></td>
+              <td><span class="chip c-speak">Pronoun-Slot Idiom</span></td>
+              <td>Inflects dynamically (<code>worth her while</code>, <code>worth your while</code>); 71% spoken screen dialogue.</td>
+            </tr>
+            <tr data-f="part3">
+              <td><a href="https://www.xoenglish.com/tools/business-vs-casual-english/"><strong>give someone the benefit of the doubt</strong></a></td>
+              <td><a href="https://www.xoenglish.com/tools/business-vs-casual-english/"><strong>charitable interpretation</strong></a></td>
+              <td><span class="chip c-ted">Diplomatic Part 3</span></td>
+              <td>68.4% screen + 24.1% TED—bridges casual speech and polished workplace reasoning.</td>
+            </tr>
+            <tr data-f="speaking writing">
+              <td><a href="https://www.xoenglish.com/pack/sex-and-the-city/"><strong>street-smart / experienced</strong></a></td>
+              <td><a href="https://www.xoenglish.com/pack/sex-and-the-city/"><strong>woman of the world</strong></a></td>
+              <td><span class="chip c-write">Irony / Literary</span></td>
+              <td>98.2% 19th-century books (WP-05); modern TV scripts invoke it deliberately for comic or ironic contrast.</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="panel">
+      <h2>30-Second Register Self-Check (3 Real Corpus Questions)</h2>
+      <div class="quiz-q" data-ans="b">
+        <div><strong>1. In IELTS Speaking Part 1, you want to disagree politely with a common stereotype. Which choice matches real American speech?</strong></div>
+        <div class="quiz-opts">
+          <button class="quiz-btn" data-o="a">On the contrary, I seldom indulge in coffee.</button>
+          <button class="quiz-btn" data-o="b">Actually, I'm not much of a coffee person.</button>
+        </div>
+        <div class="quiz-fb"></div>
+      </div>
+      <div class="quiz-q" data-ans="a">
+        <div><strong>2. Which noun appears 81.2% in TED &amp; public speeches and boosts IELTS Speaking Part 3 lexical precision?</strong></div>
+        <div class="quiz-opts">
+          <button class="quiz-btn" data-o="a">resilience</button>
+          <button class="quiz-btn" data-o="b">abstemiousness</button>
+        </div>
+        <div class="quiz-fb"></div>
+      </div>
+      <div class="quiz-q" data-ans="b">
+        <div><strong>3. Across 2.09 million TV and film dialogue sentences in XO English, how often does "self-deception" occur?</strong></div>
+        <div class="quiz-opts">
+          <button class="quiz-btn" data-o="a">Over 400 times</button>
+          <button class="quiz-btn" data-o="b">0 times (natives say "kidding yourself")</button>
+        </div>
+        <div class="quiz-fb"></div>
+      </div>
+    </section>
+
+    <section class="panel">
+      <h2>Deep-Dive Corpus Packs, Open Research &amp; AI Developer Access</h2>
+      <div class="grid">
+        <div class="box">
+          <h3><a href="https://www.xoenglish.com/pack/desperate-housewives/">Desperate Housewives Pragmatics Pack</a></h3>
+          <p>4 empirical working papers (9 DOIs, 96 constructions, 15,672 lines) covering rhetorical questions, hyperbole, antithesis, and family boundaries.</p>
+          <a href="https://www.xoenglish.com/pack/desperate-housewives/">Open Master Pack &rarr;</a>
+        </div>
+        <div class="box">
+          <h3><a href="https://www.xoenglish.com/pack/sex-and-the-city/">Sex and the City Screenwriting Pack</a></h3>
+          <p>Extended metaphor cohesion, subtext beats, and 19th-century vs. modern spoken register traps from S05E02 (2 DOIs).</p>
+          <a href="https://www.xoenglish.com/pack/sex-and-the-city/">Open Screenwriting Pack &rarr;</a>
+        </div>
+        <div class="box">
+          <h3><a href="https://www.xoenglish.com/research/">7 Open-Access Working Papers (12 DOIs)</a></h3>
+          <p>Full CC BY 4.0 papers and CSV/JSON datasets archived on Zenodo, KCWorks, Figshare, Kaggle, and Hugging Face.</p>
+          <a href="https://www.xoenglish.com/research/">Browse Research Hub &rarr;</a>
+        </div>
+        <div class="box">
+          <h3><a href="https://www.xoenglish.com/docs/">Free MCP Server &amp; OpenAPI 3.1</a></h3>
+          <p>Query 4.84M sentences in 3ms directly inside Claude Desktop, Cursor, or ChatGPT Actions with zero API keys required.</p>
+          <a href="https://www.xoenglish.com/docs/">Read Developer Docs &rarr;</a>
+        </div>
+      </div>
+    </section>
+
+    <footer>
+      Published by <strong>Owen Lee</strong> (<a href="https://orcid.org/0009-0003-8638-2870">ORCID 0009-0003-8638-2870</a>) ·
+      <a href="https://www.xoenglish.com/">XO English Home</a> ·
+      <a href="https://www.xoenglish.com/tools/">All 11 Free Tools</a> ·
+      <a href="https://www.xoenglish.com/about/">About XO English</a> ·
+      <a href="https://www.xoenglish.com/ja/">日本語</a> ·
+      <a href="https://www.xoenglish.com/zh-hant/">繁體中文</a>
+    </footer>
+  </div>
+
+  <script>
+    (function () {
+      const q = document.getElementById("q");
+      const tabs = [...document.querySelectorAll(".tab")];
+      const rows = [...document.querySelectorAll("#tbody tr")];
+      let active = "all";
+      function render() {
+        const s = (q.value || "").trim().toLowerCase();
+        rows.forEach((tr) => {
+          const okCat = active === "all" || (tr.dataset.f || "").split(" ").includes(active);
+          const okTxt = !s || tr.textContent.toLowerCase().includes(s);
+          tr.style.display = okCat && okTxt ? "" : "none";
+        });
+      }
+      q.addEventListener("input", render);
+      tabs.forEach((t) => t.addEventListener("click", () => {
+        tabs.forEach((x) => x.classList.remove("active"));
+        t.classList.add("active");
+        active = t.dataset.f;
+        render();
+      }));
+      document.querySelectorAll(".quiz-q").forEach((box) => {
+        const ans = box.dataset.ans;
+        const fb = box.querySelector(".quiz-fb");
+        box.querySelectorAll(".quiz-btn").forEach((b) => {
+          b.addEventListener("click", () => {
+            if (b.dataset.o === ans) {
+              fb.style.color = "#059669";
+              fb.textContent = "Correct! Verified by XO English's 4,842,274-sentence multi-register audit.";
+            } else {
+              fb.style.color = "#dc2626";
+              fb.textContent = "Register trap! Check the 4-register percentages in the benchmark table above.";
+            }
+          });
+        });
+      });
+    })();
+  </script>
+</body>
+</html>
